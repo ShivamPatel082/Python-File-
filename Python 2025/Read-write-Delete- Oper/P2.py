@@ -1,0 +1,5 @@
+f= open("textt.txt", "a")
+f.write(" Hiii shivam nice meating you ")
+f.close()
+f= open("textt.txt", "r")
+print(f.read())

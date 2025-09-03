@@ -1,0 +1,5 @@
+f= open("myf.txt", "w")
+f.write(" hi, good morning ")
+f.close()
+f=open("myf.txt","r")
+print(f.read())

@@ -1,0 +1,11 @@
+{
+    "python.testing.pytestArgs": [
+        "."
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true,
+    "terminal.integrated.accessibleViewFocusOnCommandExecution": false,
+    "terminal.explorerKind": "external",
+    "code-runner.runInTerminal": true,
+    "python.analysis.typeCheckingMode": "standard"
+}
